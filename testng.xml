@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="API Suite">
+<listeners>
+    <listener class-name="utils.ExtentTestNGListener"/>
+</listeners>
+
+    <test name="SMTP Tests">
+        <classes>
+            <class name="com.admin.SMTP.SMTP"/>
+        </classes>
+    </test>
+</suite>
